@@ -34,4 +34,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0027-remove-element](https://github.com/bhumikaa0006-create/leet/tree/master/0027-remove-element) |
 | [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
+| [3467-transform-array-by-parity](https://github.com/bhumikaa0006-create/leet/tree/master/3467-transform-array-by-parity) |
+## Sorting
+|  |
+| ------- |
+| [3467-transform-array-by-parity](https://github.com/bhumikaa0006-create/leet/tree/master/3467-transform-array-by-parity) |
+## Counting
+|  |
+| ------- |
+| [3467-transform-array-by-parity](https://github.com/bhumikaa0006-create/leet/tree/master/3467-transform-array-by-parity) |
 <!---LeetCode Topics End-->
