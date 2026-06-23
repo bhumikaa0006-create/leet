@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0086-partition-list](https://github.com/bhumikaa0006-create/leet/tree/master/0086-partition-list) |
 | [0203-remove-linked-list-elements](https://github.com/bhumikaa0006-create/leet/tree/master/0203-remove-linked-list-elements) |
+| [0328-odd-even-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0328-odd-even-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
