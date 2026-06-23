@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/bhumikaa0006-create/leet/tree/master/0027-remove-element) |
+| [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
 | [0876-middle-of-the-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -29,4 +30,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/bhumikaa0006-create/leet/tree/master/0027-remove-element) |
+| [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
