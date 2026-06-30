@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhumikaa0006-create/leet/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/bhumikaa0006-create/leet/tree/master/0024-swap-nodes-in-pairs) |
 | [0086-partition-list](https://github.com/bhumikaa0006-create/leet/tree/master/0086-partition-list) |
 | [0092-reverse-linked-list-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0092-reverse-linked-list-ii) |
@@ -81,10 +82,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 ## Simulation
 |  |
@@ -114,4 +117,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2396-strictly-palindromic-number](https://github.com/bhumikaa0006-create/leet/tree/master/2396-strictly-palindromic-number) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
