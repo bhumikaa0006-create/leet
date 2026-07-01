@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/bhumikaa0006-create/leet/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
+| [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
+| [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/bhumikaa0006-create/leet/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3467-transform-array-by-parity](https://github.com/bhumikaa0006-create/leet/tree/master/3467-transform-array-by-parity) |
 ## Sorting
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/bhumikaa0006-create/leet/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/bhumikaa0006-create/leet/tree/master/0125-valid-palindrome) |
+| [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 ## Brainteaser
 |  |
 | ------- |
