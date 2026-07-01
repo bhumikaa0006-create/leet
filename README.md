@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 | [0234-palindrome-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/bhumikaa0006-create/leet/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0234-palindrome-linked-list) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
+| [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/bhumikaa0006-create/leet/tree/master/2161-partition-array-according-to-given-pivot) |
 ## Math
 |  |
@@ -118,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/bhumikaa0006-create/leet/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/bhumikaa0006-create/leet/tree/master/0125-valid-palindrome) |
+| [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 ## Brainteaser
 |  |
