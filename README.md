@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 ## Recursion
 |  |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/bhumikaa0006-create/leet/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
 ## Math
 |  |
 | ------- |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/bhumikaa0006-create/leet/tree/master/0125-valid-palindrome) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
+| [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
 ## Brainteaser
 |  |
 | ------- |
