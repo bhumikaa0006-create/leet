@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/bhumikaa0006-create/leet/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/bhumikaa0006-create/leet/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/bhumikaa0006-create/leet/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/bhumikaa0006-create/leet/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0088-merge-sorted-array) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhumikaa0006-create/leet/tree/master/0002-add-two-numbers) |
+| [0066-plus-one](https://github.com/bhumikaa0006-create/leet/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [2235-add-two-integers](https://github.com/bhumikaa0006-create/leet/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/bhumikaa0006-create/leet/tree/master/2396-strictly-palindromic-number) |
