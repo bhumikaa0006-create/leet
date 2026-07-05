@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/bhumikaa0006-create/leet/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhumikaa0006-create/leet/tree/master/0002-add-two-numbers) |
+| [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [2235-add-two-integers](https://github.com/bhumikaa0006-create/leet/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/bhumikaa0006-create/leet/tree/master/2396-strictly-palindromic-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2816-double-a-number-represented-as-a-linked-list) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/bhumikaa0006-create/leet/tree/master/0020-valid-parentheses) |
+| [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/bhumikaa0006-create/leet/tree/master/0125-valid-palindrome) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -168,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0085-maximal-rectangle](https://github.com/bhumikaa0006-create/leet/tree/master/0085-maximal-rectangle) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
