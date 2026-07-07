@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2235-add-two-integers](https://github.com/bhumikaa0006-create/leet/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/bhumikaa0006-create/leet/tree/master/2396-strictly-palindromic-number) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3560-find-minimum-log-transportation-cost](https://github.com/bhumikaa0006-create/leet/tree/master/3560-find-minimum-log-transportation-cost) |
 ## Depth-First Search
 |  |
 | ------- |
