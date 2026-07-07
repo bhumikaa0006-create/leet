@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0445-add-two-numbers-ii) |
 | [0503-next-greater-element-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
 | [0503-next-greater-element-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -177,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/bhumikaa0006-create/leet/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/bhumikaa0006-create/leet/tree/master/0085-maximal-rectangle) |
 | [0503-next-greater-element-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/bhumikaa0006-create/leet/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [2487-remove-nodes-from-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/2487-remove-nodes-from-linked-list) |
 ## Design
