@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0085-maximal-rectangle](https://github.com/bhumikaa0006-create/leet/tree/master/0085-maximal-rectangle) |
 | [0143-reorder-list](https://github.com/bhumikaa0006-create/leet/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/bhumikaa0006-create/leet/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/bhumikaa0006-create/leet/tree/master/0225-implement-stack-using-queues) |
 | [0227-basic-calculator-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/bhumikaa0006-create/leet/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0234-palindrome-linked-list) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/bhumikaa0006-create/leet/tree/master/0155-min-stack) |
+| [0225-implement-stack-using-queues](https://github.com/bhumikaa0006-create/leet/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/bhumikaa0006-create/leet/tree/master/0232-implement-queue-using-stacks) |
 ## Dynamic Programming
 |  |
@@ -209,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/bhumikaa0006-create/leet/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/bhumikaa0006-create/leet/tree/master/0232-implement-queue-using-stacks) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
