@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/bhumikaa0006-create/leet/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/bhumikaa0006-create/leet/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/bhumikaa0006-create/leet/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/bhumikaa0006-create/leet/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/bhumikaa0006-create/leet/tree/master/0326-power-of-three) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/bhumikaa0006-create/leet/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/bhumikaa0006-create/leet/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/bhumikaa0006-create/leet/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0227-basic-calculator-ii) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
