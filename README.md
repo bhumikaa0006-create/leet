@@ -188,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
+| [3340-check-balanced-string](https://github.com/bhumikaa0006-create/leet/tree/master/3340-check-balanced-string) |
 ## Brainteaser
 |  |
 | ------- |
