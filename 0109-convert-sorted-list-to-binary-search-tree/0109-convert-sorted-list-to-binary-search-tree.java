@@ -42,8 +42,8 @@ class Solution {
             p.next=null;
             root.left=sortedListToBST(head);
         }
-        else
-        root.left=null;
+        //else
+        //root.left=null;
         root.right=sortedListToBST(s.next);
         return root;
     }
