@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
+| [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/bhumikaa0006-create/leet/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -219,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
+| [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
 ## Monotonic Stack
 |  |
 | ------- |
