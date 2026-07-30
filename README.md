@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/bhumikaa0006-create/leet/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [3467-transform-array-by-parity](https://github.com/bhumikaa0006-create/leet/tree/master/3467-transform-array-by-parity) |
 ## Counting
 |  |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 | [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Monotonic Stack
 |  |
 | ------- |
