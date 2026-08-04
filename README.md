@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0908-smallest-range-i](https://github.com/bhumikaa0006-create/leet/tree/master/0908-smallest-range-i) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
+| [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/bhumikaa0006-create/leet/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0445-add-two-numbers-ii) |
 | [0908-smallest-range-i](https://github.com/bhumikaa0006-create/leet/tree/master/0908-smallest-range-i) |
+| [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2235-add-two-integers](https://github.com/bhumikaa0006-create/leet/tree/master/2235-add-two-integers) |
 | [2396-strictly-palindromic-number](https://github.com/bhumikaa0006-create/leet/tree/master/2396-strictly-palindromic-number) |
@@ -396,4 +398,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
+## Geometry
+|  |
+| ------- |
+| [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
 <!---LeetCode Topics End-->
