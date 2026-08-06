@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0908-smallest-range-i](https://github.com/bhumikaa0006-create/leet/tree/master/0908-smallest-range-i) |
+| [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
+| [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/bhumikaa0006-create/leet/tree/master/0342-power-of-four) |
 | [0445-add-two-numbers-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0445-add-two-numbers-ii) |
 | [0908-smallest-range-i](https://github.com/bhumikaa0006-create/leet/tree/master/0908-smallest-range-i) |
+| [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
 | [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2235-add-two-integers](https://github.com/bhumikaa0006-create/leet/tree/master/2235-add-two-integers) |
@@ -402,4 +405,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
+## Greedy
+|  |
+| ------- |
+| [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
 <!---LeetCode Topics End-->
