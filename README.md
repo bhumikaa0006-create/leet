@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/bhumikaa0006-create/leet/tree/master/0002-add-two-numbers) |
+| [0062-unique-paths](https://github.com/bhumikaa0006-create/leet/tree/master/0062-unique-paths) |
 | [0066-plus-one](https://github.com/bhumikaa0006-create/leet/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/bhumikaa0006-create/leet/tree/master/0168-excel-sheet-column-title) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/bhumikaa0006-create/leet/tree/master/0062-unique-paths) |
 | [0085-maximal-rectangle](https://github.com/bhumikaa0006-create/leet/tree/master/0085-maximal-rectangle) |
 | [0300-longest-increasing-subsequence](https://github.com/bhumikaa0006-create/leet/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/bhumikaa0006-create/leet/tree/master/0509-fibonacci-number) |
@@ -438,4 +440,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/bhumikaa0006-create/leet/tree/master/0509-fibonacci-number) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/bhumikaa0006-create/leet/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
