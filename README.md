@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0908-smallest-range-i](https://github.com/bhumikaa0006-create/leet/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1037-valid-boomerang](https://github.com/bhumikaa0006-create/leet/tree/master/1037-valid-boomerang) |
 | [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
 | [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -151,11 +153,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/bhumikaa0006-create/leet/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 ## Simulation
 |  |
 | ------- |
@@ -246,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/bhumikaa0006-create/leet/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 | [1046-last-stone-weight](https://github.com/bhumikaa0006-create/leet/tree/master/1046-last-stone-weight) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
@@ -448,4 +453,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/bhumikaa0006-create/leet/tree/master/0062-unique-paths) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
