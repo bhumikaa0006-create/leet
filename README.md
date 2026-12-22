@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/bhumikaa0006-create/leet/tree/master/0300-longest-increasing-subsequence) |
 | [0503-next-greater-element-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
+| [0704-binary-search](https://github.com/bhumikaa0006-create/leet/tree/master/0704-binary-search) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/bhumikaa0006-create/leet/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0739-daily-temperatures](https://github.com/bhumikaa0006-create/leet/tree/master/0739-daily-temperatures) |
 | [0908-smallest-range-i](https://github.com/bhumikaa0006-create/leet/tree/master/0908-smallest-range-i) |
@@ -404,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/bhumikaa0006-create/leet/tree/master/0300-longest-increasing-subsequence) |
 | [0450-delete-node-in-a-bst](https://github.com/bhumikaa0006-create/leet/tree/master/0450-delete-node-in-a-bst) |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/bhumikaa0006-create/leet/tree/master/0530-minimum-absolute-difference-in-bst) |
+| [0704-binary-search](https://github.com/bhumikaa0006-create/leet/tree/master/0704-binary-search) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/bhumikaa0006-create/leet/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/bhumikaa0006-create/leet/tree/master/1373-maximum-sum-bst-in-binary-tree) |
 ## Quickselect
