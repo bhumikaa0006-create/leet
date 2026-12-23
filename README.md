@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/bhumikaa0006-create/leet/tree/master/0125-valid-palindrome) |
 | [0143-reorder-list](https://github.com/bhumikaa0006-create/leet/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
+| [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/bhumikaa0006-create/leet/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0168-excel-sheet-column-title](https://github.com/bhumikaa0006-create/leet/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/bhumikaa0006-create/leet/tree/master/0171-excel-sheet-column-number) |
+| [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/bhumikaa0006-create/leet/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/bhumikaa0006-create/leet/tree/master/0326-power-of-three) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/bhumikaa0006-create/leet/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/bhumikaa0006-create/leet/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/bhumikaa0006-create/leet/tree/master/0138-copy-list-with-random-pointer) |
+| [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Queue
 |  |
@@ -465,4 +468,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
