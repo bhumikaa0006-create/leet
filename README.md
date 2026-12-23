@@ -168,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/bhumikaa0006-create/leet/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/bhumikaa0006-create/leet/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/bhumikaa0006-create/leet/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
 ## Math
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
+| [1945-sum-of-digits-of-string-after-convert](https://github.com/bhumikaa0006-create/leet/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
 | [3340-check-balanced-string](https://github.com/bhumikaa0006-create/leet/tree/master/3340-check-balanced-string) |
 ## Brainteaser
