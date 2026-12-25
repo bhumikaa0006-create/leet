@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/bhumikaa0006-create/leet/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/bhumikaa0006-create/leet/tree/master/0300-longest-increasing-subsequence) |
+| [0414-third-maximum-number](https://github.com/bhumikaa0006-create/leet/tree/master/0414-third-maximum-number) |
 | [0503-next-greater-element-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/bhumikaa0006-create/leet/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/bhumikaa0006-create/leet/tree/master/0704-binary-search) |
@@ -134,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
+| [0414-third-maximum-number](https://github.com/bhumikaa0006-create/leet/tree/master/0414-third-maximum-number) |
 | [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/bhumikaa0006-create/leet/tree/master/0977-squares-of-a-sorted-array) |
