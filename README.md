@@ -135,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/bhumikaa0006-create/leet/tree/master/0148-sort-list) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0215-kth-largest-element-in-an-array) |
 | [0295-find-median-from-data-stream](https://github.com/bhumikaa0006-create/leet/tree/master/0295-find-median-from-data-stream) |
+| [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/bhumikaa0006-create/leet/tree/master/0414-third-maximum-number) |
 | [0910-smallest-range-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/bhumikaa0006-create/leet/tree/master/0912-sort-an-array) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/bhumikaa0006-create/leet/tree/master/0171-excel-sheet-column-number) |
 | [0227-basic-calculator-ii](https://github.com/bhumikaa0006-create/leet/tree/master/0227-basic-calculator-ii) |
 | [0257-binary-tree-paths](https://github.com/bhumikaa0006-create/leet/tree/master/0257-binary-tree-paths) |
+| [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/bhumikaa0006-create/leet/tree/master/0067-add-binary) |
 | [0231-power-of-two](https://github.com/bhumikaa0006-create/leet/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/bhumikaa0006-create/leet/tree/master/0342-power-of-four) |
+| [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
 ## Hash Table
 |  |
 | ------- |
@@ -305,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/bhumikaa0006-create/leet/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/bhumikaa0006-create/leet/tree/master/0138-copy-list-with-random-pointer) |
 | [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
+| [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Queue
 |  |
