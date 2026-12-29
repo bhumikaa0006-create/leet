@@ -245,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/bhumikaa0006-create/leet/tree/master/0257-binary-tree-paths) |
 | [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
 | [0844-backspace-string-compare](https://github.com/bhumikaa0006-create/leet/tree/master/0844-backspace-string-compare) |
+| [0859-buddy-strings](https://github.com/bhumikaa0006-create/leet/tree/master/0859-buddy-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/bhumikaa0006-create/leet/tree/master/1945-sum-of-digits-of-string-after-convert) |
@@ -309,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0138-copy-list-with-random-pointer](https://github.com/bhumikaa0006-create/leet/tree/master/0138-copy-list-with-random-pointer) |
 | [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
 | [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
+| [0859-buddy-strings](https://github.com/bhumikaa0006-create/leet/tree/master/0859-buddy-strings) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Queue
 |  |
