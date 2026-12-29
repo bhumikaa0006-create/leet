@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/bhumikaa0006-create/leet/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [3467-transform-array-by-parity](https://github.com/bhumikaa0006-create/leet/tree/master/3467-transform-array-by-parity) |
 ## Divide and Conquer
 |  |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0859-buddy-strings](https://github.com/bhumikaa0006-create/leet/tree/master/0859-buddy-strings) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/bhumikaa0006-create/leet/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1598-crawler-log-folder](https://github.com/bhumikaa0006-create/leet/tree/master/1598-crawler-log-folder) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/bhumikaa0006-create/leet/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/bhumikaa0006-create/leet/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2390-removing-stars-from-a-string](https://github.com/bhumikaa0006-create/leet/tree/master/2390-removing-stars-from-a-string) |
 | [3340-check-balanced-string](https://github.com/bhumikaa0006-create/leet/tree/master/3340-check-balanced-string) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/bhumikaa0006-create/leet/tree/master/0202-happy-number) |
 | [0389-find-the-difference](https://github.com/bhumikaa0006-create/leet/tree/master/0389-find-the-difference) |
 | [0859-buddy-strings](https://github.com/bhumikaa0006-create/leet/tree/master/0859-buddy-strings) |
+| [1790-check-if-one-string-swap-can-make-strings-equal](https://github.com/bhumikaa0006-create/leet/tree/master/1790-check-if-one-string-swap-can-make-strings-equal) |
 | [2099-find-subsequence-of-length-k-with-the-largest-sum](https://github.com/bhumikaa0006-create/leet/tree/master/2099-find-subsequence-of-length-k-with-the-largest-sum) |
 ## Queue
 |  |
